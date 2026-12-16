@@ -1,13 +1,32 @@
+<div dir="rtl">
+
 # New style for chat in mitmachim.top
 
-סקריפט [Tampermonkey](https://www.tampermonkey.net/) להחלת עיצוב נקי (בסגנון וואצאפ) על צאטים של [פורום מתמחים.טופ](https://mitmachim.top/).
+תוסף משתמש (**Tampermonkey / Violentmonkey**) להחלת עיצוב נקי ומודרני (בסגנון וואטסאפ) על חלונות הצ'אט של **[פורום מתמחים.טופ](https://mitmachim.top/)**, כולל רקע מותאם, בועות שיחה מובחנות וציטוט מהיר בלחיצה כפולה.
 
-להתקנה לחץ:
+## התקנה מהירה
 
-https://github.com/Tzadikvtovlo/New-style-for-chat-in-mitmachim.top/raw/refs/heads/main/Tampermonkey.user.js
+1. ודאו שמותקן בדפדפן תוסף ניהול סקריפטים ([Tampermonkey](https://www.tampermonkey.net/) או [Violentmonkey](https://violentmonkey.github.io/)).
+2. לחצו על הקישור הבא להתקנה ישירה:
 
-נוצר בסיוע צמוד של [gemini](https//gemini.google.com/app).
+👉 **[להתקנת הסקריפט (גרסה 1.3)](https://github.com/Tzadikvtovlo/New-style-for-chat-in-mitmachim.top/raw/refs/heads/main/Tampermonkey.user.js)**
 
-על בסיס סקריפט של [@לוי](https://github.com/LEVI770770).
+> התוסף תומך בעדכונים אוטומטיים ישירות מהמאגר (`@updateURL`).
 
-תמונת הרקע באדיבות [@לאצי](https://github.com/Lotzi-tosafix).
+## יכולות עיקריות
+
+- **עיצוב וואטסאפ נקי (חלונית צפה ומסך מלא):** רקע בז' עם תבנית דוגמאות (`background.png`) המותאם גם לחלונית הצ'אט הקטנה וגם למצב מסך מלא.
+- **בועות הודעה מובחנות:** הודעות יוצאות בבועה ירוקה והודעות נכנסות בבועה לבנה עם פינות מעוגלות והצללה עדינה.
+- **ציטוט מהיר בלחיצה כפולה:** לחיצה כפולה (`dblclick`) על כל הודעה בצ'אט מוסיפה אוטומטית את התוכן שלה כציטוט (`>`) ישירות לתיבת הקלט וממקדת את הסמן.
+
+## קרדיטים
+
+- מבוסס על סקריפט של **[@לוי](https://github.com/LEVI770770)**.
+- תמונת הרקע באדיבות **[@לאצי](https://github.com/Lotzi-tosafix)**.
+- נוצר בסיוע של [Gemini](https://gemini.google.com/app).
+
+## רישיון
+
+הסקריפט מופץ תחת רישיון **שימוש אישי פרטי בלבד** (זמני וניתן לביטול) – כל הזכויות שמורות ל-**Tzadikvtovlo**, ללא הרשאה להעתיק, לשנות או להפיץ מחדש. לפרטים המלאים ראו את קובץ [LICENSE](LICENSE).
+
+</div>
